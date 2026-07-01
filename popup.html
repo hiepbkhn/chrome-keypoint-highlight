@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keypoint Highlight</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔑 Keypoint Highlight</h1>
+
+    <div id="configSection">
+      <label>API Key <input type="password" id="apiKey" placeholder="nvapi-..." autocomplete="off"></label>
+      <label>Model <input type="text" id="model" placeholder="meta/llama-3.1-8b-instruct"></label>
+    </div>
+
+    <button id="extractBtn" disabled>Extract Topics</button>
+
+    <div id="topicsSection" class="hidden">
+      <h2>Topics</h2>
+      <div id="topicList"></div>
+      <button id="highlightBtn" disabled>Highlight Selected</button>
+      <button id="clearBtn" class="secondary">Clear Highlights</button>
+    </div>
+
+    <div id="statusBar"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

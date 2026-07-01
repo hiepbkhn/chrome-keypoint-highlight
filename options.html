@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keypoint Highlight — Options</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 480px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 24px; }
+    label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9rem; }
+    input[type="password"],
+    input[type="text"] {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+    }
+    .field { margin-bottom: 16px; }
+    button {
+      padding: 10px 24px;
+      background: #4285f4;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    button:hover { background: #3367d6; }
+    #status { margin-top: 12px; font-size: 0.9rem; }
+    #status.success { color: #0f9d58; }
+    #status.error { color: #d93025; }
+  </style>
+</head>
+<body>
+  <h1>Keypoint Highlight — Settings</h1>
+  <div class="field">
+    <label for="apiKey">Nvidia NIM API Key</label>
+    <input type="password" id="apiKey" placeholder="nvapi-..." autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="model">Model Name</label>
+    <input type="text" id="model" placeholder="meta/llama-3.1-8b-instruct">
+  </div>
+  <button id="save">Save</button>
+  <div id="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+I want to build a simple Chrome extension
+features:
+- call LLM from Nvidia NIM (let user put API key and model name)
+- extract key topics from the opening page
+- allow user to select 1 topic and then highlight phrases for that topic (in yellow)
