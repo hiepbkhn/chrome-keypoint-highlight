@@ -17,7 +17,7 @@ saveBtn.addEventListener("click", async () => {
   }
   await chrome.storage.sync.set({
     nimApiKey: key,
-    nimModel: model || "meta/llama-3.1-8b-instruct",
+    nimModel: model || "openai/gpt-oss-20b",
   });
   showStatus("Saved!", "success");
 });

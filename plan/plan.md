@@ -109,5 +109,5 @@
 | Dependency | Why | Notes |
 |---|---|---|
 | Nvidia NIM API key | LLM inference | User provides; stored in chrome.storage.sync |
-| Nvidia NIM model | LLM model name | User configurable; defaults to `meta/llama-3.1-8b-instruct` |
+| Nvidia NIM model | LLM model name | User configurable; defaults to `openai/gpt-oss-20b` |
 | No external JS libs | MV3 CSP restrictions | Vanilla JS only |

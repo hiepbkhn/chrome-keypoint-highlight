@@ -11,7 +11,7 @@ A Chrome extension that uses [Nvidia NIM](https://www.nvidia.com/en-us/ai/) LLMs
 ## Setup
 
 1. Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select this folder.
-2. Right-click the extension icon → **Options** to enter your NIM API key and model (e.g. `meta/llama-3.1-8b-instruct`).
+2. Right-click the extension icon → **Options** to enter your NIM API key and model (e.g. `openai/gpt-oss-20b`).
 3. Navigate to any page, click the toolbar icon, and extract topics.
 
 ## Files

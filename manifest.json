@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Extract key topics from any page and highlight related phrases using Nvidia NIM LLM.",
   "permissions": ["activeTab", "storage", "scripting"],
-  "host_permissions": ["https://api.nvidia.com/*"],
+  "host_permissions": ["https://integrate.api.nvidia.com/*"],
   "action": {
     "default_popup": "popup.html",
     "default_icon": {

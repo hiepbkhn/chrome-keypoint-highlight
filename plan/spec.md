@@ -214,7 +214,7 @@ function highlightPhrases(phrases) {
 
 Simple form:
 - API Key (password input)
-- Model name (text input, placeholder: `meta/llama-3.1-8b-instruct`)
+- Model name (text input, placeholder: `openai/gpt-oss-20b`)
 - Save button
 - On save → `chrome.storage.sync.set({nimApiKey, nimModel})` → show "Saved!"
 

@@ -1,4 +1,4 @@
-const NIM_API_BASE = "https://api.nvidia.com/v1/chat/completions";
+const NIM_API_BASE = "https://integrate.api.nvidia.com/v1/chat/completions";
 
 async function callNim(messages, model, signal) {
   const { nimApiKey } = await chrome.storage.sync.get("nimApiKey");
@@ -12,7 +12,7 @@ async function callNim(messages, model, signal) {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      model: model || "meta/llama-3.1-8b-instruct",
+      model: model || "openai/gpt-oss-20b",
       messages,
       temperature: 0.3,
       max_tokens: 1024,

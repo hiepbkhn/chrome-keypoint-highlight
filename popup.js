@@ -49,7 +49,7 @@ async function onExtract() {
   setStatus("", "");
 
   const key = apiKeyInput.value.trim();
-  const model = modelInput.value.trim() || "meta/llama-3.1-8b-instruct";
+  const model = modelInput.value.trim() || "openai/gpt-oss-20b";
   await chrome.storage.sync.set({ nimApiKey: key, nimModel: model });
 
   try {
@@ -137,11 +137,11 @@ async function onHighlight() {
       messages: [
         {
           role: "system",
-          content: `Given the following text, find all phrases that relate to the topic "${topic}". Return ONLY a JSON array of the exact string matches from the text, no other text. Example: ["phrase 1", "phrase 2"]`,
+          content: `Given the following text, find all phrases that relate to the topic "${topic}". Return ONLY a JSON array of the fuzzy string matches from the text. Example: ["phrase 1", "phrase 2"]`,
         },
         { role: "user", content: text },
       ],
-      model: modelInput.value.trim() || "meta/llama-3.1-8b-instruct",
+      model: modelInput.value.trim() || "openai/gpt-oss-20b",
     });
     if (!result.ok) {
       setStatus(result.error, "error");
